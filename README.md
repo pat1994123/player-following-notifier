@@ -8,6 +8,7 @@ Provides customizable player following notifications based on player interaction
 - Customizable notification text.
 - Customizable notification color.
 - Automatic player name insertion.
+- Notifications are restricted to players within one tile of your character.
 
 ## Configuration
 
