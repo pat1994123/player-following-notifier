@@ -70,6 +70,12 @@ public class PlayerFollowingNotifierPlugin extends Plugin
         if (event.getTarget() == local)
         {
             Player other = (Player) source;
+
+            // Only notify when the player is within one tile.
+            if (other.getWorldLocation().distanceTo(local.getWorldLocation()) > 1)
+            {
+                return;
+            }
             String name = other.getName() == null ? "unknown player" : other.getName();
             if (canNotifyPlayer(name))
             {
